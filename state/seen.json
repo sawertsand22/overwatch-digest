@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-28T15:13:25Z",
+ "last_run": "2026-11-28T23:27:02Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -1246,6 +1246,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch Rebrand Pays Off With Its Best Quarter Since Overwatch 2 Launched - VICE"
   },
+  "googlenews:895a73ec1825": {
+   "src": "googlenews",
+   "t": "2026-11-28T23:27:02Z",
+   "title": "Marvel Rivals takes another page from Overwatch's playbook, this time with a K-pop collab promoting its Avengers: Doomsday season - GamesRadar+"
+  },
   "googlenews:8a16cbccc5f1": {
    "src": "googlenews",
    "t": "2026-11-16T15:09:06Z",
@@ -1500,6 +1505,11 @@
    "src": "googlenews",
    "t": "2026-11-13T23:21:50Z",
    "title": "Fortnite x Overwatch Leak: Kiriko and Widowmaker or Juno Skins - EGamersWorld"
+  },
+  "googlenews:a8d68643eb47": {
+   "src": "googlenews",
+   "t": "2026-11-28T23:27:02Z",
+   "title": "Director’s Take – Looking Beyond Overwatch 2: Invasion - Blizzard Entertainment"
   },
   "googlenews:aaf9c21c74ff": {
    "src": "googlenews",
