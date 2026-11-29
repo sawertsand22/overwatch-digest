@@ -1,12 +1,18 @@
-**Сформировано:** 28.11.2026 23:27 UTC · новых материалов: 1 · найдено всего: 155
+**Сформировано:** 29.11.2026 15:15 UTC · новых материалов: 2 · найдено всего: 156
 
 ### Главное
-- [Marvel Rivals takes another page from Overwatch's playbook, this time with a K-pop collab promoting its Avengers: Doomsday season - GamesRadar+](https://news.google.com/rss/articles/CBMijgJBVV95cUxOOUgyeFBsZ2VnekM3U3BHMXZiSXpsWlJNMDRGSUI3ZGhlUnVEMWRaMXBEUXFwNlllb0RIeFgyNWMtU19OX082LTlGMDJvd0xEODJwMFh1dW5HY09yMnlNZjRfNXJiME8xVklyb21ReHJlSW1qYXRpRkNPV0ZtZVFobkxpOGJZa3ZVR2ZMVGdRX252aHlhRXU2ZW5jQkhYUHBHdkhYa3NCY2ZiQXNqNHR6MlRGTGZFVTlLSkFjcWtycFMyMEdsN1d3b2R0bGVOdTNCSGVZdUxaeWFlaGVKTGtBcUx0THViajNKZHFCRHU1R0l5NnFuOGstSW5XZ3hRbGwxNXR0MHNXdjFSdDJqSXc?oc=5)
+- [December 2, 2026: OCS World Finals 2026: Team Solo Mid vs. Team Liquid Esports Prediction Market - Robinhood](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFE1alBNMVdYZUY4NDZXRmp1N3pyS3ZSOEt1ZUJsbjc0MmJZY2oxM3Q2TU9xbzJRWVFSS0pfZ0VSOFpEdElXc2U5MzF2Umt0cDRBQ3FtRzBkMWo3ZTAwSFA0NWpYNkFEVlNPSVctQVpuV1RNYkktbS1IQ3F3V183SmpqNGdTaG92SExBS3VzZlRPR00tQkVjXzJCVzdXZDNQdWlyLXpiS0l6QTBSakZQRDZkd3RiZ3B6SmRFM2ZHSTlJUFU?oc=5)
+- [Overwatch Esports: OWL Grand Finals and OWCS World Finals - TalkEsport](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vVURTbnhZZVF3SlpzckxhU3pPdjhYdWZnQ25ud1AyVW53dExsekF2eFV1SFNyeEtGQWVleDNKUm5hekdMZl9YakpDTE0wMzVuLThlTg?oc=5)
 
-## 📅 Сезоны, события, патчи
+## 🏆 Киберспорт
 
-### [Marvel Rivals takes another page from Overwatch's playbook, this time with a K-pop collab promoting its Avengers: Doomsday season - GamesRadar+](https://news.google.com/rss/articles/CBMijgJBVV95cUxOOUgyeFBsZ2VnekM3U3BHMXZiSXpsWlJNMDRGSUI3ZGhlUnVEMWRaMXBEUXFwNlllb0RIeFgyNWMtU19OX082LTlGMDJvd0xEODJwMFh1dW5HY09yMnlNZjRfNXJiME8xVklyb21ReHJlSW1qYXRpRkNPV0ZtZVFobkxpOGJZa3ZVR2ZMVGdRX252aHlhRXU2ZW5jQkhYUHBHdkhYa3NCY2ZiQXNqNHR6MlRGTGZFVTlLSkFjcWtycFMyMEdsN1d3b2R0bGVOdTNCSGVZdUxaeWFlaGVKTGtBcUx0THViajNKZHFCRHU1R0l5NnFuOGstSW5XZ3hRbGwxNXR0MHNXdjFSdDJqSXc?oc=5)
-Marvel Rivals takes another page from Overwatch's playbook, this time with a K-pop collab promoting its Avengers: Doomsday season GamesRadar+
+### [December 2, 2026: OCS World Finals 2026: Team Solo Mid vs. Team Liquid Esports Prediction Market - Robinhood](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFE1alBNMVdYZUY4NDZXRmp1N3pyS3ZSOEt1ZUJsbjc0MmJZY2oxM3Q2TU9xbzJRWVFSS0pfZ0VSOFpEdElXc2U5MzF2Umt0cDRBQ3FtRzBkMWo3ZTAwSFA0NWpYNkFEVlNPSVctQVpuV1RNYkktbS1IQ3F3V183SmpqNGdTaG92SExBS3VzZlRPR00tQkVjXzJCVzdXZDNQdWlyLXpiS0l6QTBSakZQRDZkd3RiZ3B6SmRFM2ZHSTlJUFU?oc=5)
+December 2, 2026: OCS World Finals 2026: Team Solo Mid vs. Team Liquid Esports Prediction Market Robinhood
+
+<sub>`Google News` · 29.11.2026</sub>
+
+### [Overwatch Esports: OWL Grand Finals and OWCS World Finals - TalkEsport](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vVURTbnhZZVF3SlpzckxhU3pPdjhYdWZnQ25ud1AyVW53dExsekF2eFV1SFNyeEtGQWVleDNKUm5hekdMZl9YakpDTE0wMzVuLThlTg?oc=5)
+Overwatch Esports: OWL Grand Finals and OWCS World Finals TalkEsport
 
 <sub>`Google News` · 28.11.2026</sub>
 
