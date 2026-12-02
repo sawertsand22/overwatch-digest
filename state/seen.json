@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-30T18:40:03Z",
+ "last_run": "2026-12-02T01:34:25Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -876,6 +876,11 @@
    "t": "2026-11-20T15:01:52Z",
    "title": "Hero Statistics - Blizzard"
   },
+  "googlenews:31cf71d9975e": {
+   "src": "googlenews",
+   "t": "2026-12-02T01:34:25Z",
+   "title": "Overwatch Hudson release date, abilities, lore, and story preview - Esports.gg"
+  },
   "googlenews:31d415017999": {
    "src": "googlenews",
    "t": "2026-11-30T18:40:03Z",
@@ -966,6 +971,11 @@
    "t": "2026-11-12T23:19:02Z",
    "title": "Jeff Kaplan says there was ‘constant fighting’ between him and Blizzard years before he left - Video Games Chronicle"
   },
+  "googlenews:437c926494f0": {
+   "src": "googlenews",
+   "t": "2026-12-02T01:34:25Z",
+   "title": "Weekly Recall: New Hero Numbers — Overwatch 2 — Blizzard News - Blizzard News"
+  },
   "googlenews:43b418dc2bbb": {
    "src": "googlenews",
    "t": "2026-11-30T18:40:03Z",
@@ -990,6 +1000,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "All Overwatch collaborations and crossover skins (full list 2026) - Esports.gg"
+  },
+  "googlenews:4a06dcb46615": {
+   "src": "googlenews",
+   "t": "2026-12-02T01:34:25Z",
+   "title": "Nexon's Overwatch loses momentum in Korea as matchmaking complaints persist - Chosunbiz"
   },
   "googlenews:4a3ccc9688c0": {
    "src": "googlenews",
@@ -1175,6 +1190,11 @@
    "src": "googlenews",
    "t": "2026-11-20T15:01:52Z",
    "title": "Does Overwatch 2 Need To Add More Heroes To Survive the Marvel Rivals Boom? - Comic Book Resources"
+  },
+  "googlenews:67c041f3474e": {
+   "src": "googlenews",
+   "t": "2026-12-02T01:34:25Z",
+   "title": "OWCS 2026 Pre-Season Bootcamp Viewers Guide — Overwatch 2 - Blizzard News"
   },
   "googlenews:67c781349223": {
    "src": "googlenews",
@@ -2080,6 +2100,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Ride in with Claws Out for Reign of Talon – Season 3: Into the Tiger’s Den - Blizzard Entertainment"
+  },
+  "googlenews:ee23f3929670": {
+   "src": "googlenews",
+   "t": "2026-12-02T01:34:25Z",
+   "title": "Blinn Overwatch defeats Northern Illinois University in NACE play - SouthTexasNews.com"
   },
   "googlenews:effe4303ff26": {
    "src": "googlenews",
