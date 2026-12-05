@@ -1,13 +1,29 @@
-**Сформировано:** 05.12.2026 15:19 UTC · новых материалов: 1 · найдено всего: 197
+**Сформировано:** 05.12.2026 23:54 UTC · новых материалов: 3 · найдено всего: 197
 
 ### Главное
-- [Overwatch: Dallas Fuel vs Team Solo Mid (BO3) - OCS World Finals Playoffs - Decrypt](https://news.google.com/rss/articles/CBMipAFBVV95cUxOa082LWtqR21ibWVsREZYZnBvT1g2WFZWUFJpMXp6cEM0RUx1Q0VoSnhNMEhlSG5DSnV1SXpDMDhWTS1Yb3ZoUWJTdUNjRDFMVnIzOExBVDlIcVRRWUJZX3ltREZmYlUzd0RvTEFnZzhGZHV1MTZZU2l4VVd4QjNhVV9fSUsyWnNpMWNDbWthRDBmTkxBSl80V1hpcUstYXljZ1hBdw?oc=5)
+- [Three teams still standing at OWCS Finals - Field Level Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTE0RmRoazFwWDV0T245a0lpa3E0T0hKOFp2elVSNEotTDY4QmRxaGVVNWRIWm1SU0hJWm93SU8wZGxrZkRKVjRJQkc5VnE5M3VrWkhOZ3JmSHJReWo3S2ZUSFpjbUtKaGFYWlZ3RF8zWkdMMGxsUF9WM3JfSWp1dlltSzQ?oc=5)
+- [Overwatch Ranked: How to improve your performance and climb faster - Craving Tech](https://news.google.com/rss/articles/CBMinwFBVV95cUxOODhvazJreDBlZ0dBcWVuTkdDdkpkaVZVNHoxSV9kSF8zT3pYVk5Zd2xPVGg0Sk9YeG1VdDNjSmMtNkRRQmxHcFVoYUxZSTdXeXFJYUh2V0ZTZmdueWlhWlhHc3R6RDFBWGZONFVfdWFtTVhYNXBwSkNabWVfTFRGM1FtQmRkSE80N0pNaVRBVTZSQ0UzazIzQThVTzluQVE?oc=5)
+- [Reign of Talon – Season 4: Heroes of Busan Brings Out the Best - Blizzard Entertainment](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTJUVGl5N1ZQajk2a2V0UkxTMGpRTEVtOE9NMHVvOGo0RTJ6NGtRaG1zT3FQVlZfM3VRaW5yQTFTb21CYzItOG5Xclpib0hTeTFLRWF6clMzekhubmlkYlY2R2VuNHlQeTJyT1RZOUNPTkR3SzlwbGl1dy1ySFJWZFExeEpIRndUbTJDaUpOeG1hMnVqTVVLb0VkYkdlUi1YOFpualEwXzZBZl95VThyOA?oc=5)
+
+## 📅 Сезоны, события, патчи
+
+### [Reign of Talon – Season 4: Heroes of Busan Brings Out the Best - Blizzard Entertainment](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTJUVGl5N1ZQajk2a2V0UkxTMGpRTEVtOE9NMHVvOGo0RTJ6NGtRaG1zT3FQVlZfM3VRaW5yQTFTb21CYzItOG5Xclpib0hTeTFLRWF6clMzekhubmlkYlY2R2VuNHlQeTJyT1RZOUNPTkR3SzlwbGl1dy1ySFJWZFExeEpIRndUbTJDaUpOeG1hMnVqTVVLb0VkYkdlUi1YOFpualEwXzZBZl95VThyOA?oc=5)
+Reign of Talon – Season 4: Heroes of Busan Brings Out the Best Blizzard Entertainment
+
+<sub>`Google News` · 10.08.2026</sub>
+
+## 🏆 Киберспорт
+
+### [Three teams still standing at OWCS Finals - Field Level Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTE0RmRoazFwWDV0T245a0lpa3E0T0hKOFp2elVSNEotTDY4QmRxaGVVNWRIWm1SU0hJWm93SU8wZGxrZkRKVjRJQkc5VnE5M3VrWkhOZ3JmSHJReWo3S2ZUSFpjbUtKaGFYWlZ3RF8zWkdMMGxsUF9WM3JfSWp1dlltSzQ?oc=5)
+Three teams still standing at OWCS Finals Field Level Media
+
+<sub>`Google News` · 05.12.2026</sub>
 
 ## 📰 Прочие новости
 
-### [Overwatch: Dallas Fuel vs Team Solo Mid (BO3) - OCS World Finals Playoffs - Decrypt](https://news.google.com/rss/articles/CBMipAFBVV95cUxOa082LWtqR21ibWVsREZYZnBvT1g2WFZWUFJpMXp6cEM0RUx1Q0VoSnhNMEhlSG5DSnV1SXpDMDhWTS1Yb3ZoUWJTdUNjRDFMVnIzOExBVDlIcVRRWUJZX3ltREZmYlUzd0RvTEFnZzhGZHV1MTZZU2l4VVd4QjNhVV9fSUsyWnNpMWNDbWthRDBmTkxBSl80V1hpcUstYXljZ1hBdw?oc=5)
-Overwatch: Dallas Fuel vs Team Solo Mid (BO3) - OCS World Finals Playoffs Decrypt
+### [Overwatch Ranked: How to improve your performance and climb faster - Craving Tech](https://news.google.com/rss/articles/CBMinwFBVV95cUxOODhvazJreDBlZ0dBcWVuTkdDdkpkaVZVNHoxSV9kSF8zT3pYVk5Zd2xPVGg0Sk9YeG1VdDNjSmMtNkRRQmxHcFVoYUxZSTdXeXFJYUh2V0ZTZmdueWlhWlhHc3R6RDFBWGZONFVfdWFtTVhYNXBwSkNabWVfTFRGM1FtQmRkSE80N0pNaVRBVTZSQ0UzazIzQThVTzluQVE?oc=5)
+Overwatch Ranked: How to improve your performance and climb faster Craving Tech
 
-<sub>`Google News` · 03.12.2026</sub>
+<sub>`Google News` · 05.12.2026</sub>
 
 <sub>🤖 Собирается автоматически · архив: `digests/`</sub>
