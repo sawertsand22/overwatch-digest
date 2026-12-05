@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-04T09:32:12Z",
+ "last_run": "2026-12-05T00:43:43Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -710,6 +710,11 @@
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
    "title": "Overwatch x Stellar Blade: All 5 EVE Protocol Skins and What’s in the Mid-Season Patch - Fenix Bazaar"
+  },
+  "googlenews:1cee1b5662b6": {
+   "src": "googlenews",
+   "t": "2026-12-05T00:43:43Z",
+   "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch - gamesxtreme.com"
   },
   "googlenews:1d98efb1ad1c": {
    "src": "googlenews",
@@ -1711,6 +1716,11 @@
    "t": "2026-11-28T23:27:02Z",
    "title": "Director’s Take – Looking Beyond Overwatch 2: Invasion - Blizzard Entertainment"
   },
+  "googlenews:aa3092c89c17": {
+   "src": "googlenews",
+   "t": "2026-12-05T00:43:43Z",
+   "title": "Testing the OVERWATCH COOKBOOK in 2026 - Howl.Link"
+  },
   "googlenews:aaf9c21c74ff": {
    "src": "googlenews",
    "t": "2026-11-28T15:13:25Z",
@@ -1936,6 +1946,11 @@
    "t": "2026-11-25T16:55:42Z",
    "title": "OWCS World Finals 2026 schedule, matches, teams, results - Esports.gg"
   },
+  "googlenews:c5601309576f": {
+   "src": "googlenews",
+   "t": "2026-12-05T00:43:43Z",
+   "title": "Dallas Fuel, Team Liquid stay alive at OWCS Finals - Field Level Media"
+  },
   "googlenews:c5b1c3b90990": {
    "src": "googlenews",
    "t": "2026-12-04T09:32:12Z",
@@ -1960,6 +1975,11 @@
    "src": "googlenews",
    "t": "2026-11-13T14:08:25Z",
    "title": "Overwatch confirms its next playable hero Hudson is now Damage, not Support - GosuGamers"
+  },
+  "googlenews:c876c66e37c8": {
+   "src": "googlenews",
+   "t": "2026-12-05T00:43:43Z",
+   "title": "Overwatch - Official Hudson Hero Trailer - IGN Africa"
   },
   "googlenews:ca69330b892d": {
    "src": "googlenews",
