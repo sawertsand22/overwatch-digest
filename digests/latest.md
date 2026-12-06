@@ -1,49 +1,37 @@
-**Сформировано:** 06.12.2026 15:23 UTC · новых материалов: 7 · найдено всего: 197
+**Сформировано:** 06.12.2026 23:58 UTC · новых материалов: 5 · найдено всего: 197
 
 ### Главное
-- [Overwatch Season 6: Release Date & Hudson Abilities - Everything Edinburgh](https://news.google.com/rss/articles/CBMie0FVX3lxTE9kYW5LNTJuRmk2VkJKOEhEWHk4UVBicXB6NEZyWlRzc3NLb0pvNTB2QmRISDIxM2VkZjRnTXBUbEdXY2FGa1JlemozT3RBZkRQSGVSSEU5MFdkV1lOQ3NYUnpLcDNScmUzdENwV1NMcnVJMkoxYWVlMG02cw?oc=5)
-- [Overwatch reveals details on Hudson’s abilities, ultimate, passives, and perks - Esports.gg](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWld1X040QjNNQkt0MS1uSmREUEcyWWdZVWVyYmNTQjU3S3Nwd2QwTlU1N3FkdGNNTDg5WVFHbE1hYjNQd2tLSkxPRmQxbUpVXzVUV0tXNUJYZW9iT19SVDFQVEVoN3NtazVpcGpkbnBjUXVpWjlxcnRXV0FfT0lDZ2JlSk1ETFd5dVd2eGdLV2ZtMVBoZWgyMXFKaFZOenh5dDZyTnAzLUd0ZUNwZ0RVU1hlNGczdw?oc=5)
-- [Blizzard reveals Overwatch hero Hudson and previews his kit - A 90s Kid](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHUyM05TYkZtdWMzOHNzTm5XbWVqT2ZyYU1mTHJ4Z2duMVlzTlEycnJJM0dab1p5N3h3am5Pb1ZPX1k5NjRqcEFxNDVJZGsyeDcxSDM2eHFLMGdCMnhULXpwRThVUnQtaFhaV09rdUdPeXFWSzU1TzlWVmlXRzFZRGtpZnUwSy1VVG11bQ?oc=5)
-
-## 📅 Сезоны, события, патчи
-
-### [Overwatch Season 6: Release Date & Hudson Abilities - Everything Edinburgh](https://news.google.com/rss/articles/CBMie0FVX3lxTE9kYW5LNTJuRmk2VkJKOEhEWHk4UVBicXB6NEZyWlRzc3NLb0pvNTB2QmRISDIxM2VkZjRnTXBUbEdXY2FGa1JlemozT3RBZkRQSGVSSEU5MFdkV1lOQ3NYUnpLcDNScmUzdENwV1NMcnVJMkoxYWVlMG02cw?oc=5)
-Overwatch Season 6: Release Date & Hudson Abilities Everything Edinburgh
-
-<sub>`Google News` · 06.12.2026</sub>
+- [Who Is PotNoodleOW? The person behind Overwatch’s funniest viral posts - Esports.gg](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGY5ek5qNGVJR2lhcVhQcHU1aG1BcDVYMnFKU0g4d2dYWEhIQWpPNmIzRGpRUy1XWTVZenZGRlVwSWhtcnZrQ25yWGxvempYemVzaXFOQXBoTTZRWGRNUS01eS1xczBSMUhUTzNFSHhPTWdjZVlSZ05lTjJlbGM4aFh2bw?oc=5)
+- [OWCS 2027 roadmap reveals return of Overwatch Contenders - Esports.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGhjRkpURkpQSXFzTDBaaFRBOFNNZVdPNzdYQXFrdkJJYU1aQTlPSXFLWkFFa0k5Q0hma0RwNGtjVnBnYUNtZ1lIaEViMjdWQWpSemFiUTNta0xCeGc3dGt1aGRsNl9ZOGNfOXRidFRtZlo5cVRBa2w4Nko3TGZOY2xCb05weWlXemc5dUJ5TnRVeldsVmc?oc=5)
+- [Overwatch Hudson interview: Team 4 on Hudson’s story, kit, and omnic detective fantasy - Esports.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE54N2xDOVhPODFGa1ZNc2RlMXhLYU43cTJPUDBrTVh6Y2tOOXV1Z3ZhMlRCTnp6dV9ScnFneDQ3YXQ1X0pRQlRReEtkU2RkVGRLMFBXcjFUNGNlbG5LTmlDZFg3UEQ2b0ZBR0JaUG53X3RaN0hUaHc?oc=5)
 
 ## 🏆 Киберспорт
 
-### [Overwatch reveals details on Hudson’s abilities, ultimate, passives, and perks - Esports.gg](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWld1X040QjNNQkt0MS1uSmREUEcyWWdZVWVyYmNTQjU3S3Nwd2QwTlU1N3FkdGNNTDg5WVFHbE1hYjNQd2tLSkxPRmQxbUpVXzVUV0tXNUJYZW9iT19SVDFQVEVoN3NtazVpcGpkbnBjUXVpWjlxcnRXV0FfT0lDZ2JlSk1ETFd5dVd2eGdLV2ZtMVBoZWgyMXFKaFZOenh5dDZyTnAzLUd0ZUNwZ0RVU1hlNGczdw?oc=5)
-Overwatch reveals details on Hudson’s abilities, ultimate, passives, and perks Esports.gg
+### [Who Is PotNoodleOW? The person behind Overwatch’s funniest viral posts - Esports.gg](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGY5ek5qNGVJR2lhcVhQcHU1aG1BcDVYMnFKU0g4d2dYWEhIQWpPNmIzRGpRUy1XWTVZenZGRlVwSWhtcnZrQ25yWGxvempYemVzaXFOQXBoTTZRWGRNUS01eS1xczBSMUhUTzNFSHhPTWdjZVlSZ05lTjJlbGM4aFh2bw?oc=5)
+Who Is PotNoodleOW? The person behind Overwatch’s funniest viral posts Esports.gg
+
+<sub>`Google News` · 06.12.2026</sub>
+
+### [OWCS 2027 roadmap reveals return of Overwatch Contenders - Esports.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGhjRkpURkpQSXFzTDBaaFRBOFNNZVdPNzdYQXFrdkJJYU1aQTlPSXFLWkFFa0k5Q0hma0RwNGtjVnBnYUNtZ1lIaEViMjdWQWpSemFiUTNta0xCeGc3dGt1aGRsNl9ZOGNfOXRidFRtZlo5cVRBa2w4Nko3TGZOY2xCb05weWlXemc5dUJ5TnRVeldsVmc?oc=5)
+OWCS 2027 roadmap reveals return of Overwatch Contenders Esports.gg
+
+<sub>`Google News` · 06.12.2026</sub>
+
+### [Overwatch Hudson interview: Team 4 on Hudson’s story, kit, and omnic detective fantasy - Esports.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE54N2xDOVhPODFGa1ZNc2RlMXhLYU43cTJPUDBrTVh6Y2tOOXV1Z3ZhMlRCTnp6dV9ScnFneDQ3YXQ1X0pRQlRReEtkU2RkVGRLMFBXcjFUNGNlbG5LTmlDZFg3UEQ2b0ZBR0JaUG53X3RaN0hUaHc?oc=5)
+Overwatch Hudson interview: Team 4 on Hudson’s story, kit, and omnic detective fantasy Esports.gg
 
 <sub>`Google News` · 06.12.2026</sub>
 
 ## 📰 Прочие новости
 
-### [Blizzard reveals Overwatch hero Hudson and previews his kit - A 90s Kid](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHUyM05TYkZtdWMzOHNzTm5XbWVqT2ZyYU1mTHJ4Z2duMVlzTlEycnJJM0dab1p5N3h3am5Pb1ZPX1k5NjRqcEFxNDVJZGsyeDcxSDM2eHFLMGdCMnhULXpwRThVUnQtaFhaV09rdUdPeXFWSzU1TzlWVmlXRzFZRGtpZnUwSy1VVG11bQ?oc=5)
-Blizzard reveals Overwatch hero Hudson and previews his kit A 90s Kid
+### [Overwatch starts showcasing its upcoming DPS hero Hudson with new cinematic videos - Massively Overpowered](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHNfM29PX1hxN3gzZXdrYzgxZUtuaHh2R1BVRy1WMHdMRWpDSHhHRWw4ck5vVFlVSlZCTWl5Z25VX19FWENJMWVxQmhjSEVJelk5UnQ0dktIYmN5YjVJWHFZV05ZX2Vva0ZzdGFZRVdoQmtKM2xDdkhQT1ZwODB0ZHo1NlZVMlpmUDBiMWNmcGN6YkEzY0dKNFB5Ny02Y1RnazlSLU1GM05MNnBPS2dHTXdLQUtrWjNROWc?oc=5)
+Overwatch starts showcasing its upcoming DPS hero Hudson with new cinematic videos Massively Overpowered
 
 <sub>`Google News` · 06.12.2026</sub>
 
-### [Overwatch Hudson Abilities: Everything You Need to Know - The Game Haus](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQTVjZDdfeS1jTTBpd0hiRW96UVVnRi1EbVFPLXBvMjRLcTRRdmNBZHBKcHZmMnJERFo2RXV0TEJFb05oOFlTMkdDR1hhTjgybjN6N194cHZZVmVGWGtsQXpJY002bHAzeGsxcFBQeWRueXNKVkI0RFNnZ2s?oc=5)
-Overwatch Hudson Abilities: Everything You Need to Know The Game Haus
+### [Overwatch - Official Hudson Hero Gameplay Trailer - IGN](https://news.google.com/rss/articles/CBMif0FVX3lxTE1pWjBtMkEwdEVBb1RfalIxOExZOGlnRUdVSUc0VUFMMXFTOEdWN29NZ3J6bktqcF9LRUlCQ1hVRXFCTlI2d2wtekVIY3hoWHNBdDNWS2h3Y2JqZy1PMmdaTmZiUVZaWjYzaENIUzNCUlJFM3ZiNlJYOHhOMWp5UDA?oc=5)
+Overwatch - Official Hudson Hero Gameplay Trailer IGN
 
 <sub>`Google News` · 06.12.2026</sub>
-
-### [Overwatch’s Hudson arrives December 8, and his umbrella is a threat - Digg](https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tUmVSQUo1M2h0TG5rMHNLdHRSQ1pFdDRYb3A0VjBCU1FUVF9OS0J3enhvdUhxdGpDVU5EaVI1b1dUemUtcU44?oc=5)
-Overwatch’s Hudson arrives December 8, and his umbrella is a threat Digg
-
-<sub>`Google News` · 06.12.2026</sub>
-
-### [Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet - Polygon.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NbjFCSDJOdUdoWjUwd01qbWJqaEFVMjhuRzdjcTVGSjlsQW1wVW5BNkJRVG0yaEFUM19hT2pST2w1ME45WHl6TEZWbTFFSTl6dUFFRklqRW9HLXRtelE?oc=5)
-Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com
-
-<sub>`Google News` · 06.12.2026</sub>
-
-### [Blizzard Reveals New Overwatch Hero — Omnic Detective Hudson - Players](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFhJbndZQWYtb3NmcXBFRng3Q1V4dFRyMUp3VGdFeW50eGVDQmdjZGt5bzlVM1JGaGFBNDhMazJQUWJNejMwX1AwTUIzUEpabTNTby1BNndMclJTX05iZzNXdXpGOXlkZHc2aUxVaTc3OVRmZ1FDOThhMTJTZUdjcXF1ZXg3VXFnS3VzTEYwS0tXbFh50gGcAUFVX3lxTE92a2M1T2t4QTdwMXEwR0RwNVltTTJ6bVdvNWxiakluZXhEYzFNTnFMVmJ5TTRhdXZXcnVnSzcwSU0xQlkxUUxNU1oxWUhQei1WTl9iLVc4c0gzMDY5YkRKTVkxMUFzZ1Q1Nk4zU1owempYaDhBdE9FQnVBNW02TzJ0ZmhNd0pRM2h6M0FzbWE2LWt6MXFnWkFIYVNiVQ?oc=5)
-Blizzard Reveals New Overwatch Hero — Omnic Detective Hudson Players
-
-<sub>`Google News` · 04.12.2026</sub>
 
 <sub>🤖 Собирается автоматически · архив: `digests/`</sub>
