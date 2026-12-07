@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-06T23:58:54Z",
+ "last_run": "2026-12-07T18:44:20Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -926,6 +926,11 @@
    "t": "2026-11-04T13:56:23Z",
    "title": "‘Overwatch’ died for ‘Overwatch 2.’ It was totally worth it. - The Washington Post"
   },
+  "googlenews:32a8b05303df": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "CapFrameX tests have revealed a way to eliminate micro-freezes in Overwatch when using NVIDIA Reflex. - GameGPU"
+  },
   "googlenews:336b0a8ec99d": {
    "src": "googlenews",
    "t": "2026-11-29T15:15:22Z",
@@ -961,6 +966,11 @@
    "t": "2026-11-13T23:21:50Z",
    "title": "Diablo 4 May Have Crushed Overwatch 2, According to Former Dev - GameRant"
   },
+  "googlenews:3a9b6177a0d8": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "T1 Make Overwatch History with World Finals Victory - Insider Gaming"
+  },
   "googlenews:3b8f5f8e8396": {
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
@@ -980,6 +990,11 @@
    "src": "googlenews",
    "t": "2026-12-06T15:23:23Z",
    "title": "Overwatch Hudson Abilities: Everything You Need to Know - The Game Haus"
+  },
+  "googlenews:3e01d3d8538a": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "Blizzard reveals Overwatch’s 55th hero Hudson in ‘Shot in the Dark’ animated trailer - GINX TV"
   },
   "googlenews:3e4d3a001a92": {
    "src": "googlenews",
@@ -1336,6 +1351,11 @@
    "t": "2026-12-06T23:58:54Z",
    "title": "Overwatch starts showcasing its upcoming DPS hero Hudson with new cinematic videos - Massively Overpowered"
   },
+  "googlenews:6fc9c04caa4a": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "Overwatch Reveals Its 55th Hero, Hudson - THE MAGIC RAIN"
+  },
   "googlenews:70163c84a308": {
    "src": "googlenews",
    "t": "2026-11-09T15:32:04Z",
@@ -1385,6 +1405,11 @@
    "src": "googlenews",
    "t": "2026-11-30T18:40:03Z",
    "title": "Enter The Stadium – Get Ready to Battle! - Blizzard Entertainment"
+  },
+  "googlenews:79d69b47eb94": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "T1 players win OWCS 2026 World Finals: “It’s Indescribable!” - Esports.gg"
   },
   "googlenews:79d6c9328a5c": {
    "src": "googlenews",
@@ -2016,6 +2041,11 @@
    "t": "2026-12-04T09:32:12Z",
    "title": "Damn, It’s Nice To Be Getting Proper Overwatch Cinematics Again - Kotaku"
   },
+  "googlenews:c5e05f569918": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "Overwatch's Hudson Arrives Tomorrow as Season 6 Damage Hero - GodisaGeek.com"
+  },
   "googlenews:c5e9cd0fd084": {
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
@@ -2316,6 +2346,11 @@
    "t": "2026-12-05T23:54:11Z",
    "title": "Reign of Talon – Season 4: Heroes of Busan Brings Out the Best - Blizzard Entertainment"
   },
+  "googlenews:ef9b306ec210": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "Overwatch confirms Hudson's abilities and perks, releases new gameplay ahead of Season 6 - GosuGamers"
+  },
   "googlenews:effe4303ff26": {
    "src": "googlenews",
    "t": "2026-11-16T15:09:06Z",
@@ -2330,6 +2365,11 @@
    "src": "googlenews",
    "t": "2026-12-05T15:19:51Z",
    "title": "Overwatch: Dallas Fuel vs Team Solo Mid (BO3) - OCS World Finals Playoffs - Decrypt"
+  },
+  "googlenews:f0b306ce0225": {
+   "src": "googlenews",
+   "t": "2026-12-07T18:44:20Z",
+   "title": "How Noir Films, New York City, And A Critical Role Star Helped Bring Overwatch’s New Detective Hero To Life - Kotaku"
   },
   "googlenews:f15449450233": {
    "src": "googlenews",
