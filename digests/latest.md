@@ -1,54 +1,93 @@
-**Сформировано:** 07.12.2026 18:44 UTC · новых материалов: 8 · найдено всего: 197
+**Сформировано:** 08.12.2026 17:50 UTC · новых материалов: 15 · найдено всего: 198
 
 ### Главное
-- [Overwatch's Hudson Arrives Tomorrow as Season 6 Damage Hero - GodisaGeek.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE0zWFh6ZkZvN2JUS2MyS2RXREJHWW45MUprcjZFX1Zha0xQMXh0TTVhd2hYV2oxYnVUVi1xbWctWWQ1R19BZzktU2JyLU10aVJ6Qkp4SFRiZ2g3cVJNV1ZoT1k2dzRtWl9FLXcyQmhRekZ3R2ZwT1liNA?oc=5)
-- [Overwatch confirms Hudson's abilities and perks, releases new gameplay ahead of Season 6 - GosuGamers](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYXh6VE5kU0h1VG9id3YzekZYZWwyWGluN1VLR1A1S29Md3FObm5BTHk5N0tIelZGckVaR1FtY0Q4bW5RLTkyeXNabzF4cDlLZFBVbEFaNW1JLUFBckZfQ0VGdFAwTWZubGM2SDRTMncwZzVVTE1Kc085QUtwdVppekhKY3JmTnV5emgyelFULUMzU0JBM0NVNzJ5M2Rncjg3b1I4X1lXUmpzd1FkUEpwT2FJM0JtZ3AyVy1nY0Z6V054dlZINFFRcEh4WDhnaTBPMTNWZ1pn?oc=5)
-- [T1 players win OWCS 2026 World Finals: “It’s Indescribable!” - Esports.gg](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHNCQTlxRTZJSXoyaHNPZ0lVM2Rxck1RaWxRaGU0ckRWQk5SbTNyWmdFZjNMZHN4dWFfbUtTYWt4dzlNSXJrSHlrMGlyVWF5emdxam1iZXFKLUh1YWktNUhvQXljVWttbHg5VHZscFBObnhUdGV1RWg5NTE1Sk9QMVIxT25PRmswVGRBWmtQNF92aTQtUFZKQnJKU2c?oc=5)
+- [Overwatch Season 6: Chasing Shadows Brings New Hero Hudson And 6v6 Competitive Mini-Season - Pokde.Net](https://news.google.com/rss/articles/CBMia0FVX3lxTE90clhtc0RIMXdRREd0WFhhVHJqdE1KUU94eTZKSDdHQ3BNOTR3N1dNcGI2bWV0YzdCWjhISjctWll2bzNRS1JyR0REaDYwR0FuZ2hlam45TndVTkdQSTFQamdJLWoza0sxSHJj?oc=5)
+- [Overwatch's new hero is a noir robot detective with a shield umbrella, shotgun pistol, and a wicked left hook - TweakTown](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVVd4bF9ld0htMkpoUXFVTzJGZl85WVVMVTBFUk5Rc3gtMnNUSDBFZTMxaEtjOGVrcEVPY0h1RWpJT2pnZ0txU3hBMzlLdmJtTHFLRzl5Y19pb1dvMVM4eGhDVWVoY0plN3dpV24yZl81TVEtRTJJQ2drMlhQREJGa3dTaXZyREhVek9hbzdveGxKdkQ2Z0Z1T2g2WWo0UHpTY1RNNDFEaXlYVzZ5dUhwS2ZQRklHTl90bS1SVFp2Vl9xX0hNZ1BtTEdUY1VhZHFUV096NFF2UThqZGRnZEpZQUxXakFhem9jeWdR?oc=5)
+- [Crack the Case in Overwatch Season 6: Chasing Shadows](https://news.blizzard.com/en-us/article/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows)
+
+## 🆕 Герои
+
+### [Overwatch Season 6: Chasing Shadows Brings New Hero Hudson And 6v6 Competitive Mini-Season - Pokde.Net](https://news.google.com/rss/articles/CBMia0FVX3lxTE90clhtc0RIMXdRREd0WFhhVHJqdE1KUU94eTZKSDdHQ3BNOTR3N1dNcGI2bWV0YzdCWjhISjctWll2bzNRS1JyR0REaDYwR0FuZ2hlam45TndVTkdQSTFQamdJLWoza0sxSHJj?oc=5)
+Overwatch Season 6: Chasing Shadows Brings New Hero Hudson And 6v6 Competitive Mini-Season Pokde.Net
+
+<sub>`Google News` · 08.12.2026</sub>
+
+### [Overwatch's new hero is a noir robot detective with a shield umbrella, shotgun pistol, and a wicked left hook - TweakTown](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVVd4bF9ld0htMkpoUXFVTzJGZl85WVVMVTBFUk5Rc3gtMnNUSDBFZTMxaEtjOGVrcEVPY0h1RWpJT2pnZ0txU3hBMzlLdmJtTHFLRzl5Y19pb1dvMVM4eGhDVWVoY0plN3dpV24yZl81TVEtRTJJQ2drMlhQREJGa3dTaXZyREhVek9hbzdveGxKdkQ2Z0Z1T2g2WWo0UHpTY1RNNDFEaXlYVzZ5dUhwS2ZQRklHTl90bS1SVFp2Vl9xX0hNZ1BtTEdUY1VhZHFUV096NFF2UThqZGRnZEpZQUxXakFhem9jeWdR?oc=5)
+Overwatch's new hero is a noir robot detective with a shield umbrella, shotgun pistol, and a wicked left hook TweakTown
+
+<sub>`Google News` · 08.12.2026</sub>
+
+## 🎨 Скины и косметика
+
+### [Overwatch Season 6 confirms Fallout collab, Mythic skins, Blizzard World rework, and more - GosuGamers](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjBCT0otWUZzQlpTV3FyNHlZa0FXMVNRV0hnU2k5MnllNVZfUVBzdUlyU1BCU0tOX2U4YzBmeEZmNUNzb1pJUlRVUjdOXzB4WGJnbk5GVEdnanZrSmlKZGdnZlV1STB1TW5HX1RCMFNjVGVzYlRpQWR6TmdHR2hSa09UallFR09LcXM2bVhEcG5lX0E5RWZIbzloNloyMGMxaEhnMHlhcmYza1dmd05vc2VLY2VQamYydzc5aEM4LS1EWUxUdmc?oc=5)
+Overwatch Season 6 confirms Fallout collab, Mythic skins, Blizzard World rework, and more GosuGamers
+
+<sub>`Google News` · 08.12.2026</sub>
+
+### [Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed - Polygon.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hNVZOSTR4OXpfdm43dDR2VV9GRWdBYmwwRVdqZlVZbGFOMkpXOFJETUY3YV80WG5USVJlaElFZXZ5OHNxaWdmdHJDMlMyMTZyMVRSMnNjejRDdENkbXR0Y2Y0ZVJwbjY2VkdSRkFfRTlueU12VHNTUg?oc=5)
+Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed Polygon.com
+
+<sub>`Google News` · 07.12.2026</sub>
 
 ## 📅 Сезоны, события, патчи
 
-### [Overwatch's Hudson Arrives Tomorrow as Season 6 Damage Hero - GodisaGeek.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE0zWFh6ZkZvN2JUS2MyS2RXREJHWW45MUprcjZFX1Zha0xQMXh0TTVhd2hYV2oxYnVUVi1xbWctWWQ1R19BZzktU2JyLU10aVJ6Qkp4SFRiZ2g3cVJNV1ZoT1k2dzRtWl9FLXcyQmhRekZ3R2ZwT1liNA?oc=5)
-Overwatch's Hudson Arrives Tomorrow as Season 6 Damage Hero GodisaGeek.com
+### [Crack the Case in Overwatch Season 6: Chasing Shadows](https://news.blizzard.com/en-us/article/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows)
+Hit the snowy streets with a Damaging new detective and discover a season of mysteries when Season 6 launches on December 8!
+
+<img src="../images/2026-12-08/crack-the-case-in-overwatch-season-6-cha-c9d245.jpg" width="520" alt="">
+
+<sub>`Blizzard` · 07.12.2026</sub>
+
+### [Overwatch Season 6 Starts Today: Hudson’s Kit, Launch Times and Every Event Date - Shane the Gamer](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTJwb1VWQXQ1OU9LQVNoZzhyNmhGbXdSMjdjaEYya0p3MkJzbEdUTGl1NXZ5WFl2VFcxWHFIOFFuMHAyZGxaLTl5eGlGMUtJUjJ2alZ6SU5pOWljTEVJbjJVd09UQ0ZuUTZfbk5MREMwalJGb0lSR2ZqU0Z5NXJzNHZqMGw0YTg?oc=5)
+Overwatch Season 6 Starts Today: Hudson’s Kit, Launch Times and Every Event Date Shane the Gamer
+
+<sub>`Google News` · 08.12.2026</sub>
+
+### ['Fallout' Crossover Arrives in Overwatch Season 6, Launching December 9 - Inven Global](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRER2Sm53MlFKRzFXWVRrSUx6Nk0wQmpNQTFqRklyUml3US1RbXBtM3V1NWY4dGVOYkJVWDVpTE0wbU5aekRTdGprV0VfbW9GQW5sWnVDQWxCZjBEMFpGY1ZTQ09fRlVLTXlWYkxmUDliVjdWZHgzdWNvNGFxYjdxakJoQm5ETWhtVThrLUFKSHBwUi1lMzVtZVJ6YlRrSDY5YWJ6WEktN2FJOTZ1TDg0LQ?oc=5)
+'Fallout' Crossover Arrives in Overwatch Season 6, Launching December 9 Inven Global
+
+<sub>`Google News` · 08.12.2026</sub>
+
+### [Fallout Seems to Be Coming to Overwatch in Season 6 - Insider Gaming](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzS3FkUEJGODNTb1JOdWRxSF9BSGJPaGFIakF0eFQ4WG5vQ2lPdkc4bUwzNkVHUFR2S3k2eG9rdGVmTFU2X3F5M3lWck1PX0dzdFFRVFFUN2IxSFp5Y0RJV2M3X0g?oc=5)
+Fallout Seems to Be Coming to Overwatch in Season 6 Insider Gaming
 
 <sub>`Google News` · 07.12.2026</sub>
 
-### [Overwatch confirms Hudson's abilities and perks, releases new gameplay ahead of Season 6 - GosuGamers](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYXh6VE5kU0h1VG9id3YzekZYZWwyWGluN1VLR1A1S29Md3FObm5BTHk5N0tIelZGckVaR1FtY0Q4bW5RLTkyeXNabzF4cDlLZFBVbEFaNW1JLUFBckZfQ0VGdFAwTWZubGM2SDRTMncwZzVVTE1Kc085QUtwdVppekhKY3JmTnV5emgyelFULUMzU0JBM0NVNzJ5M2Rncjg3b1I4X1lXUmpzd1FkUEpwT2FJM0JtZ3AyVy1nY0Z6V054dlZINFFRcEh4WDhnaTBPMTNWZ1pn?oc=5)
-Overwatch confirms Hudson's abilities and perks, releases new gameplay ahead of Season 6 GosuGamers
+### [Overwatch Reveals Detective Character Hudson Ahead of Season 6 - Bleeding Cool News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0EzS0lyYV9JRGEtTlBXUWl4Y1M1c3BtdG1wOUt3R0tEN0hrVUUxYjVhb3o3akVCTzJnTkhIeW5ZYkVEM0xxMVhudWxQZWNSUkNyVkY1d1BHMks4YzBoSDV1OEZMR0w1R3hvMGlFVHhZamI3bE5DTk9Jbk9hbXkxMzlGWTlmZDk4N1JmMm5ZTUZJdjJ3MHRVMmxB?oc=5)
+Overwatch Reveals Detective Character Hudson Ahead of Season 6 Bleeding Cool News
 
 <sub>`Google News` · 07.12.2026</sub>
 
-## 🏆 Киберспорт
+### [Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero](https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration)
+Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows. Read more
 
-### [T1 players win OWCS 2026 World Finals: “It’s Indescribable!” - Esports.gg](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHNCQTlxRTZJSXoyaHNPZ0lVM2Rxck1RaWxRaGU0ckRWQk5SbTNyWmdFZjNMZHN4dWFfbUtTYWt4dzlNSXJrSHlrMGlyVWF5emdxam1iZXFKLUh1YWktNUhvQXljVWttbHg5VHZscFBObnhUdGV1RWg5NTE1Sk9QMVIxT25PRmswVGRBWmtQNF92aTQtUFZKQnJKU2c?oc=5)
-T1 players win OWCS 2026 World Finals: “It’s Indescribable!” Esports.gg
+<img src="../images/2026-12-08/overwatch-confirms-a-collaboration-with-b6b7da.jpg" width="520" alt="">
 
-<sub>`Google News` · 06.12.2026</sub>
+<sub>`Eurogamer` · 07.12.2026</sub>
 
-## 📰 Прочие новости
-
-### [How Noir Films, New York City, And A Critical Role Star Helped Bring Overwatch’s New Detective Hero To Life - Kotaku](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjQ2VnhISDZIcF9LdEVPSUhEZlFLQmhmMWtFTFFjTm1Kd0dkRVV4X0pvcXYyVXR3SGtfamtEY2czall3VU45d0t5ZlZaMmdwSFVpWGE1czVrVFZmSjc5UGJ3ZEVWVWxSOXBpRF96WEh1VWljNU8taXFOTzRldGF4TVJCNkxLQm1nRUJ6eFlHTm9nTHpja1dDTnhFc1VRUQ?oc=5)
-How Noir Films, New York City, And A Critical Role Star Helped Bring Overwatch’s New Detective Hero To Life Kotaku
+### [Overwatch teases new crossover with Fallout - Polygon.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE05dXZ1TDZGbldsRmNiNlRPMlF2WlozcFJudU5fVVlvdURudTJvVW83QnU5VzNaNm1oZkdONDRlUmlDRjhSWWVES1hVbFF4X2RrU000M1czbk5fZGgzRmhwNWY1N2VkM3lUXzd3?oc=5)
+Overwatch teases new crossover with Fallout Polygon.com
 
 <sub>`Google News` · 07.12.2026</sub>
 
-### [CapFrameX tests have revealed a way to eliminate micro-freezes in Overwatch when using NVIDIA Reflex. - GameGPU](https://news.google.com/rss/articles/CBMiugFBVV95cUxNek0teEFkWkN6QWt2QmRreXFTMFZhWDMydkR4Z2huU1BDN09tclJLRTRmalVjdzY0Mjh6ckt1dkhhd09ORVBtR1llbm5zVnIxZkhoRFNJOUdYUzhuOHlpOXQxSDZtMFZXUnlfSEhDVDh1UjhYVFdpWXJVMGItb01OQURHekVsa09DUjdwTkV2X0dERUh1aTVNNmJIS1NWOHpqMlFxZ1UtaWF5LXVZQnN3NjdKMnBUTDJIcmc?oc=5)
-CapFrameX tests have revealed a way to eliminate micro-freezes in Overwatch when using NVIDIA Reflex. GameGPU
+### [Overwatch - Official Season 6: Chasing Shadows Launch Trailer - IGN](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHgwSmZVaGhMaEhKMXlaOXEwU1BBSlVpN1FMNnhtVFQyb1k1U0ZCcWlXejBMY0g0RzVRVzVsUHNIN0tkcVlHZndUbnF1c2J4bFN2SkZ4YUtpQ0tGTXZtS3N6RGwzLXdLVnh2cUNtVlNDUG5zNXRlbDdwRkNIVjBvNnN6WFNMOWpDbWZQdWRR?oc=5)
+Overwatch - Official Season 6: Chasing Shadows Launch Trailer IGN
 
 <sub>`Google News` · 07.12.2026</sub>
 
-### [T1 Make Overwatch History with World Finals Victory - Insider Gaming](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3lUaHdQOE9ycXVuSUs1TzZxc0x2ckNoQ1lLemtmNDQxanZnSms5S2QtRkRPQmc2aUFmSFpSZ0FhdW5EMmM2RWFobnB2ZFhkYjRtV1RBMFJKMmJKZlJPVC1YcWJNTUpMeHR3cDVSdXowMW9OOGVkSEd5NENQalBlVW0tX015Zw?oc=5)
-T1 Make Overwatch History with World Finals Victory Insider Gaming
+### [Crack the Case in Overwatch Season 6: Chasing Shadows - Blizzard Entertainment](https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0puUjdBYkh4TUV3RVItYlJMSXZ6bzdqUDA4LXhOTWJjMGFPWUZaNFVPOS1paWJZVnVSZGIzTVd0TW4wV001cmNKLTVaT0FfdFNfNndIX2FhQ3ZuRlN6VzZlc3ZYZDBkNHVZMUhTeElJZ252V2U1YUV0VGVieUk1aUpCLXJaWlRURjBDQ0Uxa3JvNEgtbzNWM2JJcWZzb1puaW5wZXRaMA?oc=5)
+Crack the Case in Overwatch Season 6: Chasing Shadows Blizzard Entertainment
 
 <sub>`Google News` · 07.12.2026</sub>
 
-### [Overwatch Reveals Its 55th Hero, Hudson - THE MAGIC RAIN](https://news.google.com/rss/articles/CBMifEFVX3lxTE5CUnpjUHcwVU14M1d3UGRaMXlsc3lza0E1aDltZzF1eFdtQ2lYbHVWTml5XzdtUjRCRmRqdGp1UkgyRmF1eVhObUpwWUIzRm9XZ3Nra3d4RDZIek9wLVdOS1d0aXdRcFh3T01iVmFaZ3p1SDd5bmV6em9US2E?oc=5)
-Overwatch Reveals Its 55th Hero, Hudson THE MAGIC RAIN
+### [Overwatch "Season 6: Chasing Shadows" Launch Trailer - GoNintendo](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVNPcWdqWUtQT3FWS0M3RzhtYzhhUE9kcEpfbDgtdWZIbzQ3ZmZ1bmlZNVNYb2tvTWcxbV93clFFZUFVU2JKMUxvTFNQQ2RNbnh5dkRnN2NackV4dzlUMlNfZHlDM0FTd004TjhoWmJNYjNFM2d4UnA0Nm84NUcxcmxscmxWbjV0ZkFLZzBVdTloeWRxRXc?oc=5)
+Overwatch "Season 6: Chasing Shadows" Launch Trailer GoNintendo
 
 <sub>`Google News` · 07.12.2026</sub>
 
-### [Blizzard reveals Overwatch’s 55th hero Hudson in ‘Shot in the Dark’ animated trailer - GINX TV](https://news.google.com/rss/articles/CBMie0FVX3lxTE5kd2pmNlJVNTNPb0k0Tm50T0NlT0ZXU2V3QmEwVERuc0pxaDl3ZFpfRVNHN01lZGtPLThZeE84UWFuRm5tQjFFcHFWSFZ4ODFybU9STElUaW5oNDlZVjFLczNyeVRPX0Q0aEU5ZEF6WEx6bW9kV1Y5eU5QSQ?oc=5)
-Blizzard reveals Overwatch’s 55th hero Hudson in ‘Shot in the Dark’ animated trailer GINX TV
+### [Overwatch season 6 puts Competitive 6v6 role queue on a four-week clock - Digg](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IajRwLWJJNWExT1E1RmZTOE1QRlJqU1A5OUtnbXRoUkVpb1lQX3N6VUx5NE1UdjkxMWE1aXd5aEY0Q0QzT2Q0?oc=5)
+Overwatch season 6 puts Competitive 6v6 role queue on a four-week clock Digg
 
-<sub>`Google News` · 04.12.2026</sub>
+<sub>`Google News` · 07.12.2026</sub>
 
 <sub>🤖 Собирается автоматически · архив: `digests/`</sub>
