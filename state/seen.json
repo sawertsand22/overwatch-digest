@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-08T17:50:19Z",
+ "last_run": "2026-12-09T03:24:53Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -606,6 +606,11 @@
    "t": "2026-11-25T16:55:42Z",
    "title": "Overwatch Magepunk Mega Skins Return to the Shop for Mauga, Juno and More - Happy Gamer"
   },
+  "googlenews:0bd38641e03d": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "Overwatch x Fallout Collab Officially Confirmed - OpenCritic"
+  },
   "googlenews:0c299c9ed8c1": {
    "src": "googlenews",
    "t": "2026-11-04T23:21:48Z",
@@ -745,6 +750,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Tuesday Marks the End of an Era for ‘Overwatch’ - Men's Journal"
+  },
+  "googlenews:1e6052e8f5e0": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "Overwatch Season 6: Chasing Shadows Launches Tomorrow With Hudson's Full Kit And A 6v6 Role Queue Mini-Season - GameFragger.com"
   },
   "googlenews:1f139b4b60c3": {
    "src": "googlenews",
@@ -1016,6 +1026,11 @@
    "t": "2026-11-17T15:39:45Z",
    "title": "Overwatch 2 Spotlight: A New Era of Innovation and Excitement - Blizzard News"
   },
+  "googlenews:3d1a65f44795": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "Overwatch Season 6 patch notes, skins, events, hero, and more - Esports.gg"
+  },
   "googlenews:3ddbf6bdbece": {
    "src": "googlenews",
    "t": "2026-12-06T15:23:23Z",
@@ -1130,6 +1145,11 @@
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
    "title": "Overwatch's Stadium mode may now be dormant, but its 'lessons' will help shape new experiences, devs say - Destructoid"
+  },
+  "googlenews:4e3ec878363b": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "‘Overwatch’ Adds Robot Detective Hero As It Gears Up For ‘Fallout’ Crossover - Geek Culture"
   },
   "googlenews:4fd64dbc8636": {
    "src": "googlenews",
@@ -1500,6 +1520,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch 2 teases five new stories - Esports.gg"
+  },
+  "googlenews:802a4aae126b": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "With omnic detective, Overwatch season 6 'Shadow Tracking' begins - 게임메카"
   },
   "googlenews:816cdaa1a5c8": {
    "src": "googlenews",
@@ -2265,6 +2290,11 @@
    "src": "googlenews",
    "t": "2026-11-12T00:13:16Z",
    "title": "Overwatch is bringing back 6v6 Role Queue in Season 6 - GGRecon"
+  },
+  "googlenews:d5f0eeb9926c": {
+   "src": "googlenews",
+   "t": "2026-12-09T03:24:53Z",
+   "title": "Is Overwatch Down? Users Report Problems, According to Downdetector Alert : 서비스 장애 : JKN - 재경일보"
   },
   "googlenews:d68be17d085c": {
    "src": "googlenews",
