@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T20:11:23Z",
+ "last_run": "2026-12-10T22:08:32Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -270,6 +270,11 @@
    "src": "dexerto",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch just killed off its first hero…kind of"
+  },
+  "dexerto:2c07c490435e": {
+   "src": "dexerto",
+   "t": "2026-12-10T22:08:32Z",
+   "title": "How to get your Battle.net 30-year recap"
   },
   "dexerto:2f876be78aa7": {
    "src": "dexerto",
@@ -650,6 +655,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Give the Gift of Vengeance in Season 20: Vendetta — Overwatch 2 - Blizzard News"
+  },
+  "googlenews:12951ad34991": {
+   "src": "googlenews",
+   "t": "2026-12-10T22:08:32Z",
+   "title": "Blinn Overwatch captures first NJCAA Esports national championship - SouthTexasNews.com"
   },
   "googlenews:1304125fa537": {
    "src": "googlenews",
@@ -1175,6 +1185,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch 2 Is Now Just 'Overwatch' as Blizzard Promises Big Narrative Arc, Ten New Heroes, and More - MMORPG.com"
+  },
+  "googlenews:527ffb6263fa": {
+   "src": "googlenews",
+   "t": "2026-12-10T22:08:32Z",
+   "title": "Overwatch Spotlight: The Reign of Talon Begins - News - Blizzard Entertainment"
   },
   "googlenews:52b8ff14b834": {
    "src": "googlenews",
@@ -2005,6 +2020,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch Nintendo Switch 2 Port Review - Nintendo Insider"
+  },
+  "googlenews:b31b33d85906": {
+   "src": "googlenews",
+   "t": "2026-12-10T22:08:32Z",
+   "title": "Overwatch Patch Notes - Blizzard Entertainment"
   },
   "googlenews:b3665b32b7c9": {
    "src": "googlenews",
