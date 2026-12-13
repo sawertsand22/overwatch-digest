@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T21:45:15Z",
+ "last_run": "2026-12-13T21:02:22Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -771,6 +771,11 @@
    "t": "2026-12-09T03:24:53Z",
    "title": "Overwatch Season 6: Chasing Shadows Launches Tomorrow With Hudson's Full Kit And A 6v6 Role Queue Mini-Season - GameFragger.com"
   },
+  "googlenews:1e998aa27959": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "Blinn Overwatch captures first NJCAA Esports national championship - The Killeen Daily Herald"
+  },
   "googlenews:1f139b4b60c3": {
    "src": "googlenews",
    "t": "2026-12-04T09:32:12Z",
@@ -1096,6 +1101,11 @@
    "t": "2026-11-04T23:21:48Z",
    "title": "Stellar Blade's Eve and Friends Infiltrate Overwatch in All-New Crossover - Push Square"
   },
+  "googlenews:423dfa406c2a": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "News – Reach heroic heights in Overwatch Reign of Talon Season 2 - Nintendo"
+  },
   "googlenews:42707ad945a0": {
    "src": "googlenews",
    "t": "2026-12-04T09:32:12Z",
@@ -1180,6 +1190,11 @@
    "src": "googlenews",
    "t": "2026-12-09T03:24:53Z",
    "title": "‘Overwatch’ Adds Robot Detective Hero As It Gears Up For ‘Fallout’ Crossover - Geek Culture"
+  },
+  "googlenews:4f98f41fe801": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "I've Played Overwatch's Five New Heroes, And They're A Bold Leap Forward For The Hero Shooter - TheGamer"
   },
   "googlenews:4fd64dbc8636": {
    "src": "googlenews",
@@ -1320,6 +1335,11 @@
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch will drop the '2' as Jetpack Cat and four other heroes arrive on February 10 - Engadget"
+  },
+  "googlenews:5cb6f617c844": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "Overwatch x MapleStory collab features D.Va, Mercy, Genji, Kiriko, and more - Esports.gg"
   },
   "googlenews:5d12ffb615d6": {
    "src": "googlenews",
@@ -1536,6 +1556,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch 2 is being rebranded after Blizzard experiences regrets of how the sequel went - Popverse"
   },
+  "googlenews:7aa999831d0b": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "Overwatch Season 6: A Robot Detective, 6v6 Comp and Holiday Loot Boxes - DANAMIC"
+  },
   "googlenews:7b7a2e97b1a5": {
    "src": "googlenews",
    "t": "2026-12-08T17:50:19Z",
@@ -1585,6 +1610,11 @@
    "src": "googlenews",
    "t": "2026-11-04T23:21:48Z",
    "title": "Aspiring to be Yourself with Grandma — Overwatch 2 - Blizzard News"
+  },
+  "googlenews:835c60520e75": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "Blizzard is changing Overwatch 2 back to just Overwatch - Polygon.com"
   },
   "googlenews:83a499a28220": {
    "src": "googlenews",
@@ -2085,6 +2115,11 @@
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
    "title": "Welcome to the first Overwatch 2 PvP Beta - Blizzard Entertainment"
+  },
+  "googlenews:b8378f3b0a43": {
+   "src": "googlenews",
+   "t": "2026-12-13T21:02:22Z",
+   "title": "Battle.net Turns 30 With Timewalking Recaps And Celebration Bundles - The Otaku's Study"
   },
   "googlenews:b8ca8929a84f": {
    "src": "googlenews",
