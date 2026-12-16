@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T16:49:55Z",
+ "last_run": "2026-12-16T23:50:30Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -80,6 +80,11 @@
    "src": "blizzard_ru",
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch x Twitch: поддержите авторов трансляций"
+  },
+  "blizzard:23822252": {
+   "src": "blizzard_ru",
+   "t": "2026-12-16T23:50:30Z",
+   "title": "Добро пожаловать в бета-версию Overwatch 2!"
   },
   "blizzard:23823999": {
    "src": "blizzard_ru",
@@ -866,6 +871,11 @@
    "t": "2026-12-08T17:50:19Z",
    "title": "Overwatch's Developers Have No Shortage Of Ideas - TheGamer"
   },
+  "googlenews:274526d30d3d": {
+   "src": "googlenews",
+   "t": "2026-12-16T23:50:30Z",
+   "title": "Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보"
+  },
   "googlenews:27b1fcb166fa": {
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
@@ -1406,6 +1416,11 @@
    "t": "2026-11-20T00:23:07Z",
    "title": "Blizzard Removes \"2\" from Overwatch 2, Game Returns to Original Name - GamerBraves"
   },
+  "googlenews:62b36e18daf7": {
+   "src": "googlenews",
+   "t": "2026-12-16T23:50:30Z",
+   "title": "Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here - PC Gamer"
+  },
   "googlenews:633e588de2ea": {
    "src": "googlenews",
    "t": "2026-12-08T17:50:19Z",
@@ -1510,6 +1525,11 @@
    "src": "googlenews",
    "t": "2026-11-09T15:32:04Z",
    "title": "Weekly Recall: Strength, Glory, Vendetta — Overwatch 2 - Blizzard News"
+  },
+  "googlenews:722312eb71d6": {
+   "src": "googlenews",
+   "t": "2026-12-16T23:50:30Z",
+   "title": "Tracer and Emily get married in Overwatch - Esports.gg"
   },
   "googlenews:72b215359408": {
    "src": "googlenews",
@@ -2355,6 +2375,11 @@
    "src": "googlenews",
    "t": "2026-11-12T00:13:16Z",
    "title": "Overwatch Season 6 hero reveal set for OWCS World Finals 2026 - Esports.gg"
+  },
+  "googlenews:cdf6cab26798": {
+   "src": "googlenews",
+   "t": "2026-12-16T23:50:30Z",
+   "title": "Director’s Take: Small Steps, Big Leaps - Blizzard Entertainment"
   },
   "googlenews:ce5c2b62e8e0": {
    "src": "googlenews",

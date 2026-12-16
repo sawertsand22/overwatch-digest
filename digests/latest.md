@@ -1,25 +1,27 @@
-**Сформировано:** 16.12.2026 16:49 UTC · новых материалов: 3 · найдено всего: 198
+**Сформировано:** 16.12.2026 23:50 UTC · новых материалов: 3 · найдено всего: 198
 
 ### Главное
-- [Overwatch's Sierra Comes Out as Bisexual, Fans Celebrate! - PinkNews](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sQXJCN1lJcl96TlFNY2w1WEt2ZjFCc1gzYjV4WGZUWnJLV3ZZLU1TdUpyQXlpd2ZSZVdNLV80eDVmVXYyXy1IaURaeFZYT3REUlhETlI1SV9McXJjWU5NUnNSb1V6ZV9vVC0ycE9WU0ZTUlRjT0hYZ1h3?oc=5)
-- [Overwatch’s Tracer is engaged to Emily, ten years after the game showed us they were a couple - Flicker Magazine](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFFNcGlJVGJTc1BlRmlCYUY1QXRsems4RVZzNFM1X3pvanVSc1NsMzFMZXVYeHRVZUpyd05reVVpSlFvSmdrZEdpbEM2MkRBakFMRFdzVTJEMHFoclJCRXRITnJfTEVuLS1hSk55dVhqS2I0Xy1CaDJFZlM1RFNJX2JFNXczeVU1UVE?oc=5)
-- [Eyes on the Bis? Sierra in ‘Overwatch’ Is Revealed to Be Bisexual - Them](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5S0FEeF85UEZuV3hYTGNQcFRHOE4zRlpYYVpWWVU4SVY4QzVnWmExVzJWbXFtb0pGX0Y4NVBfMVY1OF82LWIxaVBYaVlhWXVZQ1JWaHJmTkFnV1hkVG0yN0cxWGVnRHpBaTJKUV82RVJNYjg?oc=5)
+- [Tracer and Emily get married in Overwatch - Esports.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVNkTnVJZl9zb1FveVZ0X1RJUGVQZThnNTNnTzFqWlItVWpZUE1DWmhWNGdLcmhnLWdPSE8zaXhYa0lHdlVtV3E2bkNjMmtjOXJIeFFWb2dLVWpockNjdWdiTjVXU2tITEdrcXBzS1VZUXdvd3gzcmluQnlHUXJVZ0dn?oc=5)
+- [Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WklCSjE4M2pVeEdFcDJNZmZaSUVqVDh5X29Mdm9jWmZRLTNVQXdoOTRWRFdvZnd6YzU3dGVPLUEzWm1scnM2WUlyZks2UU00QmQ2MkljbFBnRUdEcXM1TUlR?oc=5)
+- [Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here - PC Gamer](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEVxWVVEakN2eXhzWElZalZoZk80WjAzNUJLVXVxcG5NRG1EeGhMWW92aktCSE9fcERJbzMwYk5aaTVTMzB2WW92WG1xbm9TR2VEczFPN1RZVUlNckF4RVE1SkhnU0ZPM1IySHQ1VFg3cE4yV1pfQnBfU0R0UEZ6ZFBSQzFUMWZ0bDVIVXJjbTBvQjBFSVZjMGpNZVlBU1VCLW9fcktUcW5lUzE4b3ItNF9fMnhibFEzbUZoenFSbw?oc=5)
+
+## 🏆 Киберспорт
+
+### [Tracer and Emily get married in Overwatch - Esports.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVNkTnVJZl9zb1FveVZ0X1RJUGVQZThnNTNnTzFqWlItVWpZUE1DWmhWNGdLcmhnLWdPSE8zaXhYa0lHdlVtV3E2bkNjMmtjOXJIeFFWb2dLVWpockNjdWdiTjVXU2tITEdrcXBzS1VZUXdvd3gzcmluQnlHUXJVZ0dn?oc=5)
+Tracer and Emily get married in Overwatch Esports.gg
+
+<sub>`Google News` · 15.12.2026</sub>
 
 ## 📰 Прочие новости
 
-### [Overwatch's Sierra Comes Out as Bisexual, Fans Celebrate! - PinkNews](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sQXJCN1lJcl96TlFNY2w1WEt2ZjFCc1gzYjV4WGZUWnJLV3ZZLU1TdUpyQXlpd2ZSZVdNLV80eDVmVXYyXy1IaURaeFZYT3REUlhETlI1SV9McXJjWU5NUnNSb1V6ZV9vVC0ycE9WU0ZTUlRjT0hYZ1h3?oc=5)
-Overwatch's Sierra Comes Out as Bisexual, Fans Celebrate! PinkNews
+### [Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WklCSjE4M2pVeEdFcDJNZmZaSUVqVDh5X29Mdm9jWmZRLTNVQXdoOTRWRFdvZnd6YzU3dGVPLUEzWm1scnM2WUlyZks2UU00QmQ2MkljbFBnRUdEcXM1TUlR?oc=5)
+Is Overwatch Down? Users Report Problems, According to Downdetector 재경일보
 
 <sub>`Google News` · 16.12.2026</sub>
 
-### [Overwatch’s Tracer is engaged to Emily, ten years after the game showed us they were a couple - Flicker Magazine](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFFNcGlJVGJTc1BlRmlCYUY1QXRsems4RVZzNFM1X3pvanVSc1NsMzFMZXVYeHRVZUpyd05reVVpSlFvSmdrZEdpbEM2MkRBakFMRFdzVTJEMHFoclJCRXRITnJfTEVuLS1hSk55dVhqS2I0Xy1CaDJFZlM1RFNJX2JFNXczeVU1UVE?oc=5)
-Overwatch’s Tracer is engaged to Emily, ten years after the game showed us they were a couple Flicker Magazine
+### [Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here - PC Gamer](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEVxWVVEakN2eXhzWElZalZoZk80WjAzNUJLVXVxcG5NRG1EeGhMWW92aktCSE9fcERJbzMwYk5aaTVTMzB2WW92WG1xbm9TR2VEczFPN1RZVUlNckF4RVE1SkhnU0ZPM1IySHQ1VFg3cE4yV1pfQnBfU0R0UEZ6ZFBSQzFUMWZ0bDVIVXJjbTBvQjBFSVZjMGpNZVlBU1VCLW9fcktUcW5lUzE4b3ItNF9fMnhibFEzbUZoenFSbw?oc=5)
+Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here PC Gamer
 
-<sub>`Google News` · 16.12.2026</sub>
-
-### [Eyes on the Bis? Sierra in ‘Overwatch’ Is Revealed to Be Bisexual - Them](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5S0FEeF85UEZuV3hYTGNQcFRHOE4zRlpYYVpWWVU4SVY4QzVnWmExVzJWbXFtb0pGX0Y4NVBfMVY1OF82LWIxaVBYaVlhWXVZQ1JWaHJmTkFnV1hkVG0yN0cxWGVnRHpBaTJKUV82RVJNYjg?oc=5)
-Eyes on the Bis? Sierra in ‘Overwatch’ Is Revealed to Be Bisexual Them
-
-<sub>`Google News` · 16.12.2026</sub>
+<sub>`Google News` · 14.10.2026</sub>
 
 <sub>🤖 Собирается автоматически · архив: `digests/`</sub>
