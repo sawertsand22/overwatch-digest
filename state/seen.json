@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T01:59:58Z",
+ "last_run": "2026-12-16T16:49:55Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -1161,6 +1161,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "All Overwatch collaborations and crossover skins (full list 2026) - Esports.gg"
   },
+  "googlenews:480f2d0ced78": {
+   "src": "googlenews",
+   "t": "2026-12-16T16:49:55Z",
+   "title": "Overwatch's Sierra Comes Out as Bisexual, Fans Celebrate! - PinkNews"
+  },
   "googlenews:4a06dcb46615": {
    "src": "googlenews",
    "t": "2026-12-02T01:34:25Z",
@@ -1175,6 +1180,11 @@
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
    "title": "Follow us into the shadows—Overwatch 2 Halloween Terror is back! - Blizzard Entertainment"
+  },
+  "googlenews:4b303b35e205": {
+   "src": "googlenews",
+   "t": "2026-12-16T16:49:55Z",
+   "title": "Overwatch’s Tracer is engaged to Emily, ten years after the game showed us they were a couple - Flicker Magazine"
   },
   "googlenews:4b573edd1c58": {
    "src": "googlenews",
@@ -1831,6 +1841,11 @@
    "t": "2026-12-08T17:50:19Z",
    "title": "Blinn Overwatch takes down No. 2 Northwood in NACE showdown - The Killeen Daily Herald"
   },
+  "googlenews:986369961567": {
+   "src": "googlenews",
+   "t": "2026-12-16T16:49:55Z",
+   "title": "Eyes on the Bis? Sierra in ‘Overwatch’ Is Revealed to Be Bisexual - Them"
+  },
   "googlenews:98f06932ce92": {
    "src": "googlenews",
    "t": "2026-11-25T16:55:42Z",
@@ -2485,6 +2500,11 @@
    "src": "googlenews",
    "t": "2026-11-03T22:59:19Z",
    "title": "Overwatch's Director Addresses The Possibility Of PvE Story Missions Returning - TheGamer"
+  },
+  "googlenews:dc3d3e94d60a": {
+   "src": "googlenews",
+   "t": "2026-12-16T16:49:55Z",
+   "title": "Blizzard Rebrands Overwatch 2 to \"Overwatch,\" Adds 10 New Heroes, and Revamps Game Systems - TechPowerUp"
   },
   "googlenews:ddd3f9f2a661": {
    "src": "googlenews",
