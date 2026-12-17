@@ -1,27 +1,36 @@
-**Сформировано:** 16.12.2026 23:50 UTC · новых материалов: 3 · найдено всего: 198
+**Сформировано:** 17.12.2026 12:35 UTC · новых материалов: 4 · найдено всего: 197
 
 ### Главное
-- [Tracer and Emily get married in Overwatch - Esports.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVNkTnVJZl9zb1FveVZ0X1RJUGVQZThnNTNnTzFqWlItVWpZUE1DWmhWNGdLcmhnLWdPSE8zaXhYa0lHdlVtV3E2bkNjMmtjOXJIeFFWb2dLVWpockNjdWdiTjVXU2tITEdrcXBzS1VZUXdvd3gzcmluQnlHUXJVZ0dn?oc=5)
-- [Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WklCSjE4M2pVeEdFcDJNZmZaSUVqVDh5X29Mdm9jWmZRLTNVQXdoOTRWRFdvZnd6YzU3dGVPLUEzWm1scnM2WUlyZks2UU00QmQ2MkljbFBnRUdEcXM1TUlR?oc=5)
-- [Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here - PC Gamer](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEVxWVVEakN2eXhzWElZalZoZk80WjAzNUJLVXVxcG5NRG1EeGhMWW92aktCSE9fcERJbzMwYk5aaTVTMzB2WW92WG1xbm9TR2VEczFPN1RZVUlNckF4RVE1SkhnU0ZPM1IySHQ1VFg3cE4yV1pfQnBfU0R0UEZ6ZFBSQzFUMWZ0bDVIVXJjbTBvQjBFSVZjMGpNZVlBU1VCLW9fcktUcW5lUzE4b3ItNF9fMnhibFEzbUZoenFSbw?oc=5)
+- [Overwatch Season 6: Chasing Shadows introduces a new hero, 6v6 Competitive, and more - Craving Tech](https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19jUUFRZlVZMEpmbzItM285NHV4dDJpcUhLS3lndXdiVXh0VG5pdXZLY19iZ0FrZG1BcmlCaFRRbkVxdTBnR1NpNGdsTUI5eWU0dUZTNWp6WHFyNW5nNkpxR3ZTTFd6aDYtdEVHMzBfVTVIZHV4MEQwMVNpSXRveGpQX3NXUjhiMUtlb3Y3TExZVjFqcFBqenpMMG9tdGFFLVp5Mnh5bXhjMVpPSHBxWm9MQU8?oc=5)
+- [MapleStory Launches Mechanic Remaster and Overwatch Collaboration - Inven Global](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDJIaXVZY1ZKNGx0VEpMUTdOMUZfVlZETEZkdllxMlp4aHhYaFpRSU5xMHRzNWlnRUFDbkttNUtibnVoZWh0eFlUdGJtdzgtaVNYdjRBU3NXVGVVZ29seDM5N09VejlQQ2l0WWs3M0I0bU1lVUJHU0VDdnE1Nl95WU8zZGhQS25VaFdnNnBRMEo1enJCZ1BTWFNfSUxFUnBidmJucG9NS0NFeU01?oc=5)
+- [Ex-Overwatch boss Jeff Kaplan says live-service games get more hate than single-player](https://www.dexerto.com/overwatch/ex-overwatch-boss-jeff-kaplan-says-live-service-games-get-more-hate-than-single-player-3437617/)
 
-## 🏆 Киберспорт
+## 🆕 Герои
 
-### [Tracer and Emily get married in Overwatch - Esports.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVNkTnVJZl9zb1FveVZ0X1RJUGVQZThnNTNnTzFqWlItVWpZUE1DWmhWNGdLcmhnLWdPSE8zaXhYa0lHdlVtV3E2bkNjMmtjOXJIeFFWb2dLVWpockNjdWdiTjVXU2tITEdrcXBzS1VZUXdvd3gzcmluQnlHUXJVZ0dn?oc=5)
-Tracer and Emily get married in Overwatch Esports.gg
+### [Overwatch Season 6: Chasing Shadows introduces a new hero, 6v6 Competitive, and more - Craving Tech](https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19jUUFRZlVZMEpmbzItM285NHV4dDJpcUhLS3lndXdiVXh0VG5pdXZLY19iZ0FrZG1BcmlCaFRRbkVxdTBnR1NpNGdsTUI5eWU0dUZTNWp6WHFyNW5nNkpxR3ZTTFd6aDYtdEVHMzBfVTVIZHV4MEQwMVNpSXRveGpQX3NXUjhiMUtlb3Y3TExZVjFqcFBqenpMMG9tdGFFLVp5Mnh5bXhjMVpPSHBxWm9MQU8?oc=5)
+Overwatch Season 6: Chasing Shadows introduces a new hero, 6v6 Competitive, and more Craving Tech
 
-<sub>`Google News` · 15.12.2026</sub>
+<sub>`Google News` · 17.12.2026</sub>
+
+## 📅 Сезоны, события, патчи
+
+### [MapleStory Launches Mechanic Remaster and Overwatch Collaboration - Inven Global](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDJIaXVZY1ZKNGx0VEpMUTdOMUZfVlZETEZkdllxMlp4aHhYaFpRSU5xMHRzNWlnRUFDbkttNUtibnVoZWh0eFlUdGJtdzgtaVNYdjRBU3NXVGVVZ29seDM5N09VejlQQ2l0WWs3M0I0bU1lVUJHU0VDdnE1Nl95WU8zZGhQS25VaFdnNnBRMEo1enJCZ1BTWFNfSUxFUnBidmJucG9NS0NFeU01?oc=5)
+MapleStory Launches Mechanic Remaster and Overwatch Collaboration Inven Global
+
+<sub>`Google News` · 17.12.2026</sub>
 
 ## 📰 Прочие новости
 
-### [Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WklCSjE4M2pVeEdFcDJNZmZaSUVqVDh5X29Mdm9jWmZRLTNVQXdoOTRWRFdvZnd6YzU3dGVPLUEzWm1scnM2WUlyZks2UU00QmQ2MkljbFBnRUdEcXM1TUlR?oc=5)
-Is Overwatch Down? Users Report Problems, According to Downdetector 재경일보
+### [Ex-Overwatch boss Jeff Kaplan says live-service games get more hate than single-player](https://www.dexerto.com/overwatch/ex-overwatch-boss-jeff-kaplan-says-live-service-games-get-more-hate-than-single-player-3437617/)
+Jeff Kaplan highlighted how live-service devs can face outsized criticism despite players spending thousands of hours with a single game.
 
-<sub>`Google News` · 16.12.2026</sub>
+<img src="../images/2026-12-17/ex-overwatch-boss-jeff-kaplan-says-live-ec2e42.jpg" width="520" alt="">
 
-### [Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here - PC Gamer](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEVxWVVEakN2eXhzWElZalZoZk80WjAzNUJLVXVxcG5NRG1EeGhMWW92aktCSE9fcERJbzMwYk5aaTVTMzB2WW92WG1xbm9TR2VEczFPN1RZVUlNckF4RVE1SkhnU0ZPM1IySHQ1VFg3cE4yV1pfQnBfU0R0UEZ6ZFBSQzFUMWZ0bDVIVXJjbTBvQjBFSVZjMGpNZVlBU1VCLW9fcktUcW5lUzE4b3ItNF9fMnhibFEzbUZoenFSbw?oc=5)
-Looking back on 10 years of Overwatch, the promises kept, and where Team 4 goes from here PC Gamer
+<sub>`Dexerto` · 17.12.2026</sub>
 
-<sub>`Google News` · 14.10.2026</sub>
+### [D.Va appears for MapleStory Mechanic remaster - 게임메카](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VWUhyWTN4WUNrTjRELWpmdDZPVm5jTlJ4WmFRY0I3aXl5QVdUOTA2X1JDNHVqUUJ0aDQ2TmR0VHpqb1BwSjJFYzMzdC1KZGtpenYxMjU5dXA3NjZW?oc=5)
+D.Va appears for MapleStory Mechanic remaster 게임메카
+
+<sub>`Google News` · 17.12.2026</sub>
 
 <sub>🤖 Собирается автоматически · архив: `digests/`</sub>
