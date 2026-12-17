@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T12:35:26Z",
+ "last_run": "2026-12-17T21:52:44Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -2940,6 +2940,11 @@
    "src": "pcgamer",
    "t": "2026-12-09T20:11:23Z",
    "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 M"
+  },
+  "pcgamer:703644db05eb": {
+   "src": "pcgamer",
+   "t": "2026-12-17T21:52:44Z",
+   "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within th"
   },
   "pcgamer:70efdbc21ca2": {
    "src": "pcgamer",
