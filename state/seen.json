@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T21:52:44Z",
+ "last_run": "2026-12-18T12:11:01Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -351,6 +351,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch officially ditches the “2” from its name after four years"
   },
+  "dexerto:63136cb7bcb0": {
+   "src": "dexerto",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Ex-Overwatch boss Jeff Kaplan says live-service games get more hate than single-player"
+  },
   "dexerto:64ecfbeae94b": {
    "src": "dexerto",
    "t": "2026-11-03T05:27:57Z",
@@ -671,6 +676,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "Give the Gift of Vengeance in Season 20: Vendetta — Overwatch 2 - Blizzard News"
   },
+  "googlenews:121e197bb3be": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Fleta leaves T1 Overwatch to complete military service - Inven Global"
+  },
   "googlenews:12951ad34991": {
    "src": "googlenews",
    "t": "2026-12-10T22:08:32Z",
@@ -916,6 +926,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "‘Overwatch 2’ Rebrands to ‘Overwatch’ as New Year-Long Story Arc Launches (Gaming News Roundup) - Variety"
   },
+  "googlenews:29eb8480c725": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Eyes on the Bis? Sierra in ‘Overwatch’ Is Revealed to Be Bisexual - Pride.com"
+  },
   "googlenews:2b8417dfad63": {
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
@@ -1045,6 +1060,11 @@
    "src": "googlenews",
    "t": "2026-12-16T01:59:58Z",
    "title": "Step into the Spotlight — Overwatch 2 — Blizzard News - Blizzard News"
+  },
+  "googlenews:34b78669577d": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Nexon's MapleStory Teams Up With Overwatch Hero D.Va - Seoul Economic Daily"
   },
   "googlenews:3557004310a0": {
    "src": "googlenews",
@@ -1425,6 +1445,11 @@
    "src": "googlenews",
    "t": "2026-11-21T14:23:39Z",
    "title": "Overwatch Spotlight: The Reign of Talon Begins - News - Blizzard"
+  },
+  "googlenews:6056cedf2498": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Overwatch 2 Stadium Asia Streamer Showdown - Blizzard Entertainment"
   },
   "googlenews:607204ebffbf": {
    "src": "googlenews",
@@ -2116,6 +2141,11 @@
    "t": "2026-11-04T13:56:23Z",
    "title": "Overwatch 2 Launches October 4 as a Free-to-Play Live Experience - Blizzard Entertainment"
   },
+  "googlenews:acf839d4c079": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Overwatch’s Tracer And Emily Get Engaged In New Comic - YOUR EX"
+  },
   "googlenews:ad2f45c56d7a": {
    "src": "googlenews",
    "t": "2026-11-03T05:27:57Z",
@@ -2330,6 +2360,11 @@
    "src": "googlenews",
    "t": "2026-12-08T17:50:19Z",
    "title": "Overwatch: New trailer ends with a surprise for Fallout fans - Notebookcheck"
+  },
+  "googlenews:c20bf349402b": {
+   "src": "googlenews",
+   "t": "2026-12-18T12:11:01Z",
+   "title": "Overwatch 2 Reveals D.Mon as Its Newest Tank Hero - DLCompare.com"
   },
   "googlenews:c2d539a257fd": {
    "src": "googlenews",
