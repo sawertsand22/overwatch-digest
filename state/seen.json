@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T12:11:01Z",
+ "last_run": "2026-12-18T21:41:03Z",
  "seen": {
   "blizzard:23784372": {
    "src": "blizzard_ru",
@@ -710,6 +710,11 @@
    "src": "googlenews",
    "t": "2026-11-04T13:56:23Z",
    "title": "One-Punch Man x Overwatch 2 - Blizzard Entertainment"
+  },
+  "googlenews:156bd5508438": {
+   "src": "googlenews",
+   "t": "2026-12-18T21:41:03Z",
+   "title": "Crack the Case in Overwatch Season 6: Chasing Shadows — Overwatch 2 - Blizzard News"
   },
   "googlenews:15e1390559eb": {
    "src": "googlenews",
@@ -1861,6 +1866,11 @@
    "t": "2026-11-03T05:27:57Z",
    "title": "Overwatch 2 Is Done As Title Returns To Being Just Overwatch - Bleeding Cool News"
   },
+  "googlenews:9128280a6985": {
+   "src": "googlenews",
+   "t": "2026-12-18T21:41:03Z",
+   "title": "Is Overwatch Down? Users Report Problems, According to Downdetector - 재경일보"
+  },
   "googlenews:91deacabf091": {
    "src": "googlenews",
    "t": "2026-11-28T15:13:25Z",
@@ -2795,6 +2805,11 @@
    "src": "googlenews",
    "t": "2026-12-07T18:44:20Z",
    "title": "How Noir Films, New York City, And A Critical Role Star Helped Bring Overwatch’s New Detective Hero To Life - Kotaku"
+  },
+  "googlenews:f0c0aa9d6b87": {
+   "src": "googlenews",
+   "t": "2026-12-18T21:41:03Z",
+   "title": "Overwatch December 17 2026 Patch Notes - IGN"
   },
   "googlenews:f15449450233": {
    "src": "googlenews",
